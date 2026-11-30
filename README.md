@@ -1,4 +1,4 @@
-### Olá sou Lucas Ballonje Desenvolvedor Fullstack👋
+<img width="1794" height="845" alt="image" src="https://github.com/user-attachments/assets/4369f582-f09a-44c9-a795-c2c301aaf11e" />### Olá sou Lucas Ballonje Desenvolvedor Fullstack👋
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" alt="Desktop Computer" width="25" height="25" /> Atualmente trabalhando como Desenvolvedor Front-end
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Open%20Book.png" alt="Open Book" width="25" height="25" />Atualmente estudando NodeJS com Prisma
 
@@ -18,7 +18,7 @@
  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Hand%20with%20Fingers%20Splayed%20Light%20Skin%20Tone.png" alt="Hand with Fingers Splayed Light Skin Tone" width="25" height="25" /> Meu nome é Lucas Ballonje sou desenvolvedor FullStack <br />
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" alt="Brain" width="25" height="25" />Atualmente focado em me consolidar como desenvolvedor pleno com excelência e escrever algo além do código  <br />
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" alt="Man Technologist Light Skin Tone" width="25" height="25" /> Minhas principais stacks são HTML, SCSS, Javascript, Typescript, React, TailwindCSS, Styled-components, NodeJS, PHP, Laravel.<br />
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" alt="Robot" width="25" height="25" /> Em breve meu portfolio!
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" alt="Robot" width="25" height="25" /> https://www.lucasballonje.com.br/
 
 
 ## Contato
