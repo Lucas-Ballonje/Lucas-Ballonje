@@ -12,13 +12,13 @@ jobs:
   trophy:
     runs-on: ubuntu-latest
     steps:
-      - name: Baixar troféus (tema dracula)
-        run: |
-          mkdir -p dist
-          curl -fsSL --retry 5 --retry-delay 10 \
-            "https://github-profile-trophy.vercel.app/?username=${{ github.repository_owner }}&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false" \
-            -o dist/trophy.svg
-          grep -q "<svg" dist/trophy.svg
+      - name: Gerar troféus (tema dracula)
+        uses: ryo-ma/github-profile-trophy@master
+        with:
+          username: ${{ github.repository_owner }}
+          output_path: dist/trophy.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          theme: dracula
 
       - name: Publicar no branch trophy-output
         uses: crazy-max/ghaction-github-pages@v4
