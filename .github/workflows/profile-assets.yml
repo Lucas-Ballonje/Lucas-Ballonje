@@ -1,0 +1,47 @@
+name: Generate profile assets
+
+on:
+  schedule:
+    - cron: "0 */12 * * *" # a cada 12 horas
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  trophy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar troféus (tema dracula)
+        run: |
+          mkdir -p dist
+          curl -fsSL --retry 5 --retry-delay 10 \
+            "https://github-profile-trophy.vercel.app/?username=${{ github.repository_owner }}&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false" \
+            -o dist/trophy.svg
+          grep -q "<svg" dist/trophy.svg
+
+      - name: Publicar no branch trophy-output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: trophy-output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  pacman:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Gerar Pac-Man
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+
+      - name: Publicar no branch pacman-output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: pacman-output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
